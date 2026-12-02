@@ -23,7 +23,7 @@ import numpy as np
 from functools import cached_property
 
 from .parsers.gpaw import check_legacy_gpaw
-from .parsers import ParserAbinit, ParserVasp, ParserEspresso, ParserW90, ParserGPAW
+from .parsers import ParserAbinit, ParserEspresso, ParserFleur, ParserGPAW, ParserVasp, ParserW90
 from .kpoint import Kpoint
 from .spacegroup import SpaceGroup
 from .spacegroup_irreps import SpaceGroupIrreps
@@ -596,6 +596,78 @@ class BandStructure:
         return bandstr
 
 
+
+    @classmethod
+    def from_fleur(
+        cls,
+        prefix=None,
+        Ecut=None,
+        IBstart=None,
+        IBend=None,
+        kplist=None,
+        onlysym=False,
+        spin_channel=None,
+        irreps=False,
+        from_sym_file=None,
+        spacegroup=None,
+        magmom=None,
+        read_kpoints=True,
+        **kwargs
+    ):
+        """Parse the interstitial wave functions written by FLEUR. See ParserFleur."""
+
+        parser = ParserFleur(prefix)
+        Lattice, positions, typat, alat = parser.parse_lattice()
+
+        if spacegroup is None:
+            cls_spacegroup, kwargs_spacegroup = cls.get_spacegroup_cls(
+                spin_channel=spin_channel, irreps=irreps, **kwargs)
+            # What the caller asks for wins, then what the file says. Falling back to the
+            # file matters: without magnetic moments the space group comes back
+            # paramagnetic, and symmetry is then imposed that the states do not have.
+            # `None` is the right value for a non-magnetic run -- it selects the
+            # non-magnetic branch rather than a grey group.
+            if magmom is None:
+                magmom = kwargs_spacegroup.pop("magmom", None)
+            else:
+                kwargs_spacegroup.pop("magmom", None)
+            if magmom is None:
+                magmom = parser.parse_magmom()
+            spacegroup = cls_spacegroup.from_cell(
+                real_lattice=Lattice, positions=positions, typat=typat,
+                spinor=parser.spinor, alat=alat, from_sym_file=from_sym_file,
+                magmom=magmom, **kwargs_spacegroup)
+
+        if onlysym:
+            return cls(kpoints=[], spacegroup=spacegroup, Ecut=Ecut)
+
+        spinor = spacegroup.spinor
+        spinpol, Ecut0, EF_in, NK, NBin = parser.parse_header(spin_channel=spin_channel)
+
+        (kplist_noskip, mp_grid, NBout, NBin, IBstart, IBend, Ecut,
+         efermi) = cls.get_check_mpgrid(parser=parser, spacegroup=spacegroup, kplist=kplist,
+                                        EF_in=EF_in, Ecut=Ecut, Ecut0=Ecut0, IBstart=IBstart,
+                                        IBend=IBend, NBin=NBin, NK=NK, **kwargs)
+
+        def get_kpoint(ik, getE=True, getWF=True, getG=True, paw=False):
+            logger.debug("Parsing wave functions at k-point #%3d", ik)
+            WF, Energy, kg, kpt = parser.parse_kpoint(ik, getE=getE, getWF=getWF)
+            if getWF:
+                WF, kg, eKG = sortIG(ik + 1, kg, kpt, WF, spacegroup.reciprocal_lattice,
+                                     Ecut0, Ecut)
+            else:
+                eKG = None
+            kp, kwargs_kpoint = cls._set_kpoint(
+                spacegroup=spacegroup, efermi=efermi, rec_lattice=spacegroup.reciprocal_lattice,
+                spinor=spinor, irreps=irreps, kpt=kpt, WF=WF, Energy=Energy, kg=kg, eKG=eKG,
+                ik=ik, IBstart=IBstart, IBend=IBend, NBout=NBout, NBin=NBin, **kwargs)
+            return kp, kwargs_kpoint
+
+        bandstr = cls(kplist=kplist_noskip, spacegroup=spacegroup, Ecut=Ecut, mp_grid=mp_grid,
+                      efermi=efermi, kpoint_getter=get_kpoint)
+        if read_kpoints:
+            bandstr.read_all_kpoints()
+        return bandstr
 
     @classmethod
     def get_spacegroup_cls(cls,

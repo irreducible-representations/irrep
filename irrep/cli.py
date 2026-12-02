@@ -169,7 +169,7 @@ do not hesitate to contact the author:
 )
 @click.option(
     "-code",
-    type=click.Choice(["vasp", "abinit", "espresso", "wannier90", "gpaw"]),
+    type=click.Choice(["vasp", "abinit", "espresso", "fleur", "wannier90", "gpaw"]),
     default="vasp",
     help="Set which electronic structure code to interface with. If using ABINIT, always use "
     '"istwfk=1".',
