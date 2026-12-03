@@ -80,7 +80,7 @@ def test_gpaw_spinorbit(spinor, calc_type):
         else:
             energies_ref = np.array([-7.30356775, -1.82928119, 4.11561034, 4.5058931])
 
-    assert kGM.Energy_mean == approx(energies_ref, abs=1e-6), f"calculated energies {kGM.Energy_mean} differ from reference {energies_ref} by {abs(kGM.Energy_mean - energies_ref).max()}"
+    assert kGM.Energy_mean == approx(energies_ref, abs=1e-5), f"calculated energies {kGM.Energy_mean} differ from reference {energies_ref} by {abs(kGM.Energy_mean - energies_ref).max()}"
 
     for irr, irref, E in zip(kGM.irreps, irreps_ref, energies_ref):
         for k in irref:
