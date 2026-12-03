@@ -116,5 +116,23 @@ def parse_files(
             read_paw=read_paw,
             **kwargs
         )
+    elif code == "fleur":
+        # `prefix` is the HDF5 file FLEUR wrote; inp.xml, kpts.xml and out.xml of the same
+        # run are read from the directory beside it.
+        return BandStructure.from_fleur(
+            prefix=prefix,
+            Ecut=Ecut,
+            IBstart=IBstart,
+            IBend=IBend,
+            kplist=kplist,
+            EF=EF,
+            onlysym=onlysym,
+            spin_channel=spin_channel,
+            irreps=irreps,
+            spacegroup=spacegroup,
+            select_grid=select_grid,
+            irreducible=irreducible,
+            **kwargs
+        )
     else:
-        raise ValueError(f"code {code} not recognized, must be one of 'vasp', 'abinit', 'espresso', 'wannier90' or 'gpaw'")
+        raise ValueError(f"code {code} not recognized, must be one of 'vasp', 'abinit', 'espresso', 'fleur', 'wannier90' or 'gpaw'")

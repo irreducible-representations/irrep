@@ -204,6 +204,9 @@ def log_message(message, verbosity=0, level=0, *args, **kwargs):
     The package itself uses direct logger.* calls; this helper only preserves
     compatibility with the vendored irreptables code while keeping the logger
     configuration as the single source of truth for output behaviour.
+
+    Note: it is not used in irrep anymore, but it is used in irreptables. 
+    In future, it will also be removed from irreptables, and replaced with direct logger.* calls.
     """
     level_name = level if level in (0, 1, 2) else verbosity
     if level_name not in (0, 1, 2):
