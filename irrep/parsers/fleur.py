@@ -110,7 +110,7 @@ class ParserFleur(ParserCommon):
         # explicitly to override this.
         if self.l_noco or self.jspins == 2:
             a, b = np.array(ang).T
-            self.magmom = np.stack([np.sin(b)*np.cos(a), np.sin(b)*np.sin(a), np.cos(b)],
+            self.magmom = np.stack([np.sin(b) * np.cos(a), np.sin(b) * np.sin(a), np.cos(b)],
                                    axis=1)
         else:
             self.magmom = None
@@ -175,11 +175,11 @@ class ParserFleur(ParserCommon):
                                  for k in lst[0].iter("kPoint")])
         return self._kl
 
-    def parse_kpoint(self, ik, verbosity=0, getE=True, getWF=True):
+    def parse_kpoint(self, ik, getE=True, getWF=True):
         g = self.file[f"kpt_{ik + 1}"]
         a = g.attrs
         nv = np.ravel(a["nv"]).astype(int)
-        nlotot = int(np.ravel(a["nlotot"])[0])
+        # nlotot = int(np.ravel(a["nlotot"])[0]) # this is not used
         nrec = int(np.ravel(a["nrec"])[0])
         row_dn = int(np.ravel(a["row_dn"])[0])
         nb = int(np.ravel(a["nband"])[0])
@@ -214,7 +214,7 @@ class ParserFleur(ParserCommon):
         # transpose, so it arrives here as (nrec, nband, nrow, 2). Likewise gvec, written
         # as (3, ng, jspins), arrives as (jspins, ng, 3).
         z = np.array(g["z"])
-        z = z[..., 0] + 1j*z[..., 1]                     # (nrec, nband, nrow)
+        z = z[..., 0] + 1j * z[..., 1]                     # (nrec, nband, nrow)
         nG = nvc[0]
         WF = np.stack([z[rec[s], :nb, off[s]:off[s] + nG] for s in range(len(rec))],
                       axis=-1)                           # (nband, nG, nspinor)

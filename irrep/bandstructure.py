@@ -650,6 +650,8 @@ class BandStructure:
                                         IBend=IBend, NBin=NBin, NK=NK, **kwargs)
 
         def get_kpoint(ik, getE=True, getWF=True, getG=True, paw=False):
+            assert paw is False, "PAW parsing not implemented for FLEUR"
+            assert getG is True, "getG must be True for FLEUR"
             logger.debug("Parsing wave functions at k-point #%3d", ik)
             WF, Energy, kg, kpt = parser.parse_kpoint(ik, getE=getE, getWF=getWF)
             if getWF:
