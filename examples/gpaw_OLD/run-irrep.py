@@ -8,9 +8,9 @@ nspinor = 2 if spinor else 1
 print("Fermi level", calc.get_fermi_level())
 bandstructure = BandStructure.from_gpaw(calculator_gpaw=calc,
                                 spinor=spinor,
-                                IBstart=10*nspinor+1,
-                                IBend=15*nspinor,
-                                Ecut=50, 
+                                IBstart=10 * nspinor + 1,
+                                IBend=15 * nspinor,
+                                Ecut=50,
                                 degen_thresh=2e-4,
                                 calculate_traces=True,
                                 irreps=True,

@@ -1,13 +1,11 @@
 #!/usr/bin/env python
 
 
-#parallel run with :  gpaw -P 16 python run-gpaw.py 
+# parallel run with :  gpaw -P 16 python run-gpaw.py
 
 import numpy as np
-from irrep.bandstructure import BandStructure
 from gpaw import GPAW, PW
 from ase import Atoms
-from ase.parallel import world
 
 
 c = 7.46567804
@@ -23,7 +21,7 @@ lattice = np.array([[r3 / 2, 1 / 2, ca],
 x = 0.237
 Bi2 = Atoms(symbols='Bi2',
             scaled_positions=[(-x, -x, -x),
-                                ( x, x, x)],
+                              ( x, x, x)],
             cell=lattice,
             pbc=True)
 calc = GPAW(

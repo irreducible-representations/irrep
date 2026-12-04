@@ -532,7 +532,7 @@ class BandStructure:
 
         if onlysym:
             return cls(kpoints=[], spacegroup=spacegroup, Ecut=Ecut, read_all_kpoints=False)
-        spinor = spacegroup.spinor
+        # spinor = spacegroup.spinor
 
         parser = ParserGPAW(calculator=calculator_gpaw,
                             spinor=bool(spinor),
@@ -552,7 +552,7 @@ class BandStructure:
 
         NBin, kpred, Lattice, _spinor, typat, positions, EF_in = parser.parse_header()
         if Ecut is None:
-            raise RuntimeError("Ecut mandatory for GPAW")
+            Ecut = parser.calculator.parameters.mode.ecut
         Ecut0 = Ecut
         NK = kpred.shape[0]
 

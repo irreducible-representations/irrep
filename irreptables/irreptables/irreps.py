@@ -42,8 +42,8 @@ class SymopTable:
         line_length = len(numbers)
         if line_length > 13:
             self.S = (
-                np.array(numbers[12:16], dtype=float)
-                * np.exp(1j * np.pi * np.array(numbers[16:20], dtype=float))
+                np.array(numbers[12:16], dtype=float) *
+                np.exp(1j * np.pi * np.array(numbers[16:20], dtype=float))
             ).reshape(2, 2)
         else:
             self.S = np.eye(2)

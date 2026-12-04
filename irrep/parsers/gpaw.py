@@ -7,7 +7,10 @@ import numpy as np
 logger = logging.getLogger(__name__)
 
 
-
+def is_noncollinear(calc):
+    if hasattr(calc, 'dft'):                 # new GPAW (26 default)
+        return not calc.dft.ibzwfs.collinear
+    return not calc.wfs.collinear
 
 
 class ParserGPAW(ParserCommon):
@@ -20,13 +23,16 @@ class ParserGPAW(ParserCommon):
         spin_channel = self.spin_channels[spin_channel]
         from gpaw import GPAW
 
+        self.noncollinear = is_noncollinear(calculator)
         if isinstance(calculator, str):
             calculator = GPAW(calculator)
         self.calculator = calculator
         self.nband = self.calculator.get_number_of_bands()
         self.spinor = spinor
 
-        if self.spinor:
+        if self.noncollinear:
+            self.spin_channels = [0]
+        elif self.spinor:
             nspins = self.calculator.get_number_of_spins()
             self.spin_channels = np.arange(nspins)
         else:
@@ -61,10 +67,12 @@ class ParserGPAW(ParserCommon):
             )
             for ispin in self.spin_channels
         ]
+        if self.noncollinear:
+            WFupdw = [wf.transpose(0, 2, 3, 4, 1) for wf in WFupdw]
         Eupdw = [self.calculator.get_eigenvalues(kpt=ik, spin=ispin) for ispin in self.spin_channels]
 
         logger.debug("shapes of WFupdw: %s", [wf.shape for wf in WFupdw])
-        ngx, ngy, ngz = WFupdw[0].shape[1:]
+        ngx, ngy, ngz = WFupdw[0].shape[1:4]
         kpt = self.calculator.get_ibz_k_points()[ik]
         assert np.allclose(kpt, self.get_kpt_coord(ik)), f"Found kpt[{ik}] {kpt} in the wavefunction file, but expected {self.get_kpt_coord(ik)}"
         kg, eKG = calc_gvectors(
@@ -98,10 +106,12 @@ class ParserGPAW(ParserCommon):
                 WFspinor[:, :, s] = V[:, s::2] @ WFupdw[s]
             energies = E
             WFout = WFspinor
+        elif self.noncollinear:
+            WFout = WFupdw[0]
+            energies = self.calculator.get_eigenvalues(kpt=ik, spin=self.spin_channels[0])
         else:
             WFout = WFupdw[0][:, :, None]
             energies = self.calculator.get_eigenvalues(kpt=ik, spin=self.spin_channels[0])
-
         return energies, WFout, kg, kpt, eKG
 
 

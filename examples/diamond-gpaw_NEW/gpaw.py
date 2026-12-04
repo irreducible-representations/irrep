@@ -6,7 +6,7 @@ seed = "diamond"
 
 a = 3.227
 lattice = a * (np.ones((3, 3)) - np.eye(3)) / 2
-positions = np.array([[0, 0, 0], [1, 1, 1]])/4
+positions = np.array([[0, 0, 0], [1, 1, 1]]) / 4
 typeat = [1, 1]
 atoms = Atoms(
     "C2", cell=lattice, pbc=[1, 1, 1], scaled_positions=positions
@@ -38,4 +38,3 @@ calc_nscf_irred = calc_scf.fixed_density(
     convergence={'bands': 20},
     txt=f'{seed}-nscf-irred.txt')
 calc_nscf_irred.write(f'{seed}-nscf.gpw', mode='all')
-

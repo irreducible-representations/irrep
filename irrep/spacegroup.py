@@ -910,27 +910,34 @@ class SpaceGroup:
         spacegroup : irrep.spacegroup.SpaceGroup
             The detected spacegroup.
         """
+        collinear = True
         lattice = calculator.atoms.cell
         if typat is None:
             typat = calculator.atoms.get_atomic_numbers()
             if magnetic:
                 if magmom is None:
                     magmom = get_magnetic_moments(calculator, legacy_gpaw=legacy_gpaw)
-                    assert magmom.shape == (len(calculator.atoms),)
+                    assert magmom.shape[0] == len(calculator.atoms), "magmom should have the same length as the number of atoms"
+                    if magmom.ndim == 2:
+                        collinear = False
             else:
                 magmom = np.zeros(len(calculator.atoms), dtype=float)
-            magmom = group_numbers(magmom, precision=mag_symprec)
-            magmom_set = set(magmom)
-            if len(magmom_set) > 1:
-                magmom_map = {m: i + 1 for i, m in enumerate(sorted(magmom_set))}
-                typat = [int(typat[i] * 1000 + magmom_map[mag]) for i, mag in enumerate(magmom)]
+            if collinear:
+                magmom = group_numbers(magmom, precision=mag_symprec)
+                magmom_set = set(magmom)
+                if len(magmom_set) > 1:
+                    magmom_map = {m: i + 1 for i, m in enumerate(sorted(magmom_set))}
+                    typat = [int(typat[i] * 1000 + magmom_map[mag]) for i, mag in enumerate(magmom)]
         else:
             assert len(typat) == len(calculator.atoms), "typat should have the same length as the number of atoms"
+        if not collinear:
+            spinor = True
         logger.info("typat used for spacegroup detection (accounting magmom): %s", typat)
         positions = calculator.atoms.get_scaled_positions()
         return cls.from_cell(real_lattice=lattice,
                              positions=positions,
                              typat=typat,
+                             magmom=None if collinear else magmom,
                              spinor=spinor if spinor is not None else False,
                              **kwargs_cell
                                 )
