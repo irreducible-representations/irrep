@@ -118,12 +118,14 @@ class ParserFleur(ParserCommon):
     # ------------------------------------------------------------------ out.xml
     def _read_out(self):
         self.efermi = float(self.out.find(".//FermiEnergy").get("value")) * Hartree_eV
-        # One block per (k-point, spin). A spin-orbit run holds the spinor eigenvalues in
-        # the spin=1 blocks, which is what the wannierisation uses.
+        # One block per (k-point, spin), and both are kept. A spin-orbit or non-collinear
+        # run puts the spinor eigenvalues in the spin=1 blocks and has nothing to choose;
+        # a collinear spin-polarised run has a genuine second channel, and choosing it is
+        # what spin_channel is for.
         self.eig = {}
         for e in self.out.iter("eigenvaluesAt"):
-            if e.get("spin") == "1":
-                self.eig[int(e.get("ikpt"))] = np.array(e.text.split(), dtype=float)
+            key = (int(e.get("spin")), int(e.get("ikpt")))
+            self.eig[key] = np.array(e.text.split(), dtype=float)
         b = self.inp.find(".//bands")
         self.min_band = int(b.get("minBand")) if b is not None else 1
         self.max_band = int(b.get("maxBand")) if b is not None else None
@@ -144,6 +146,15 @@ class ParserFleur(ParserCommon):
                 self.efermi,
                 int(np.ravel(self.file.attrs["nkpt"])[0]),
                 int(np.ravel(self.file["kpt_1"].attrs["nband"])[0]))
+
+    @property
+    def _ispin(self):
+        """Which of the two collinear records to read: one for 'dw', zero otherwise.
+
+        A spinor run reads both records and never comes through here with a channel set,
+        so the default of zero is also what every non-polarised run gets.
+        """
+        return 1 if getattr(self, "spin_channel", None) == "dw" else 0
 
     def parse_lattice(self):
         lattice = self.lattice * BOHR
@@ -186,7 +197,7 @@ class ParserFleur(ParserCommon):
         kpt = self._kpts()[ik]
 
         if getE:
-            e = self.eig[ik + 1]
+            e = self.eig[(self._ispin + 1, ik + 1)]
             Energy = e[self.min_band - 1:(self.max_band or len(e))] * Hartree_eV
         else:
             Energy = None
@@ -208,7 +219,10 @@ class ParserFleur(ParserCommon):
                     "the two spinor components have different plane-wave sets and cannot "
                     "share one G list (this happens for a spin spiral)")
         else:
-            rec, off, nvc = (0,), (0,), (nv[0],)
+            # Not a spinor. A collinear spin-polarised run still writes one record per
+            # channel, and spin_channel says which; everything else has only record zero.
+            s = self._ispin
+            rec, off, nvc = (s,), (0,), (nv[s],)
 
         # FLEUR writes (2, nrow, nband, nrec) and the Fortran HDF5 interface does not
         # transpose, so it arrives here as (nrec, nband, nrow, 2). Likewise gvec, written
@@ -224,7 +238,7 @@ class ParserFleur(ParserCommon):
             if not np.array_equal(gv[0, :nG], gv[1, :nG]):
                 raise RuntimeError("the two spinor components list the same number of "
                                    "plane waves in a different order")
-        kg = gv[0, :nG, :]
+        kg = gv[rec[0] if gv.shape[0] > rec[0] else 0, :nG, :]
         return WF, Energy, kg, kpt
 
     def local_orbital_share(self, ik=0):
