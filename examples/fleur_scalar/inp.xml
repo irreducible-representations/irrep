@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fleurInput fleurInputVersion="0.40">
+   <comment>
+      Si, alpha silicon, bulk, delta project                                                              
+   </comment>
+   <calculationSetup>
+      <cutoffs Kmax="3.7" Gmax="11.1" GmaxXC="11.1" numbands="16"/>
+      <scfLoop itmax="15" minDistance="0.00001" maxIterBroyd="15" imix="Anderson" alpha="0.05" precondParam="0.0" spinf="2.0" sdNocoIR="T"/>
+      <coreElectrons ctail="T" frcor="F" kcrel="0" coretail_lmax="0"/>
+      <xcFunctional name="pbe" relativisticCorrections="F"/>
+      <magnetism jspins="1"/>
+      <soc l_soc="F" theta="0.0" phi="0.0" spav="F"/>
+      <expertModes spex="0" secvar="F"/>
+      <geometryOptimization l_f="F" forcealpha="1.0" forcemix="BFGS" epsdisp="0.00001" epsforce="0.00001"/>
+      <ldaU l_linMix="F" mixParam="0.05" spinf="1.0"/>
+   </calculationSetup>
+   <cell>
+      <bzIntegration valenceElectrons="8.0" mode="hist" fermiSmearingEnergy="0.001">
+         <kPointListSelection listName="wannier"/>
+         <!-- k-points included here -->
+         <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="kpts.xml"> </xi:include>
+      </bzIntegration>
+      <!-- symmetry operations included here -->
+      <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="sym.xml"> </xi:include>
+      <bulkLattice scale="1.0">
+         <bravaisMatrix>
+            <row-1>    0.0000000000000000     5.1673552752000003     5.1673552752000003</row-1>
+            <row-2>    5.1673552752000003     0.0000000000000000     5.1673552752000003</row-2>
+            <row-3>    5.1673552752000003     5.1673552752000003     0.0000000000000000</row-3>
+         </bravaisMatrix>
+      </bulkLattice>
+   </cell>
+   <atomSpecies>
+      <species name="Silicon (Si)" element="Si" atomicNumber="14">
+         <mtSphere radius="2.18" gridPoints="721" logIncrement="0.016"/>
+         <atomicCutoffs lmax="8" lnonsphr="6"/>
+         <electronConfig flipSpins="F">
+            <coreConfig>(1s1/2) (2s1/2) (2p1/2) (2p3/2)</coreConfig>
+            <valenceConfig>(3s1/2) (3p1/2) (3p3/2)</valenceConfig>
+            <stateOccupation state="(3p1/2)" spinUp="0.3333333333333" spinDown="0.3333333333333"/>
+            <stateOccupation state="(3p3/2)" spinUp="0.6666666666667" spinDown="0.6666666666667"/>
+         </electronConfig>
+         <energyParameters s="3" p="3" d="3" f="4"/>
+         <wannierproj l="0" m="0"/>
+         <wannierproj l="1" m="0"/>
+      </species>
+   </atomSpecies>
+   <atomGroups>
+      <atomGroup species="Silicon (Si)">
+         <relPos label="                   1">1.000/8.000 1.000/8.000 1.000/8.000</relPos>
+         <relPos label="                   2">-1.000/8.000 -1.000/8.000 -1.000/8.000</relPos>
+         <force calculate="T" relaxXYZ="TTT"/>
+      </atomGroup>
+   </atomGroups>
+   <output dos="F" band="F" slice="F">
+      <checks vchk="F" cdinf="F"/>
+      <bandDOS minEnergy="-.5*Htr" maxEnergy="0.5*Htr" sigma="0.015" storeEVData="T"/>
+      <vacuumDOS vacdos="F" integ="F" star="F" nstars="0" locx1="0.0" locy1="0.0" locx2="0.0" locy2="0.0" nstm="0" tworkf="0.0"/>
+      <unfoldingBand unfoldBand="F" supercellX="1" supercellY="1" supercellZ="1"/>
+      <plotting iplot="0" polar="F">
+         <plot TwoD="T" vec1="  1.0  0.0  0.0" vec2="  0.0  1.0  0.0" vec3="  0.0  0.0  1.0" zero="  0.0  0.0  0.0" file="plot"/>
+      </plotting>
+      <chargeDensitySlicing numkpt="0" minEigenval="0.0" maxEigenval="0.0" nnne="0" pallst="F"/>
+      <specialOutput eonly="F"/>
+      <moessbauerParams electricFieldGradient="T" isomerShift="T" coreHyperfine="T" valenceHyperfine="T"/>
+      <magneticCircularDichroism mcd="F" energyLo="-10.0" energyUp="0.0"/>
+      <!-- Set wannierize="T" once the SCF has converged. disFrozMax is an
+           absolute energy in Htr: E_F + 0.1837 is a frozen window at E_F + 5 eV. -->
+      <wannierlib wannierize="T">
+         <bands numBands="16" minBand="1" maxBand="16"/>
+         <disentanglement disFrozMax="0.0" disNumIter="10000" disConvTol="0.000000001" disConvWindow="10" disMixRatio="0.5"/>
+         <wannierization numIter="10000" convTol="0.000000001" convWindow="10" precond="F"/>
+         <operators>
+            <hamiltonian                 rs="F" ki="F"/>
+            <position                    rs="F"/>
+            <positionPw90                rs="F"/>
+            <velocity                           ki="F"/>
+            <spin              ks="F"    rs="F" ki="F"/>
+            <orbital           ks="F"    rs="F" ki="F"/>
+            <spinOrbit         ks="F"    rs="F" ki="F"/>
+            <exchangeTorque    ks="F"    rs="F" ki="F"/>
+            <bmn               ks="F"    rs="F"/>
+            <cmn               ks="F"    rs="F"/>
+            <fmn               ks="F"    rs="F"/>
+         </operators>
+         <interpolation>
+            <domain listName="path-2" suffix="dense" refinementPoints="10"/>
+         </interpolation>
+         <export wannier90="F" wannierberri="F" irrep="T" bmesh="F"
+                 orbitrans="F" juwip="F" plotWF="F">
+            <plotWF grid="40 40 40" cells="1 1 1"/>
+         </export>
+      </wannierlib>
+   </output>
+  <!-- We include the file relax.xml here to enable relaxations (see documentation) -->
+  <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="relax.xml"> <xi:fallback/> </xi:include>
+</fleurInput>
+
+<!--
+Command line when calling inpgen (only for documentation purposes):
+inpgen -f Si.inp -wann Si:sp -noKsym -kpt wannier#gamma@grid=2,2,2
+
+Initial (original) inpgen input (only for documentation purposes):
+Si, alpha silicon, bulk, delta project
+&input  cartesian=F /
+      0.0000000000       5.1673552752       5.1673552752
+      5.1673552752       0.0000000000       5.1673552752
+      5.1673552752       5.1673552752       0.0000000000
+      1.0000000000
+      1.0000000000       1.0000000000       1.0000000000
+
+      2
+     14       0.1250000000       0.1250000000       0.1250000000
+     14      -0.1250000000      -0.1250000000      -0.1250000000
+-->

@@ -1,0 +1,4833 @@
+{
+    "spacegroup": {
+        "name": "Fd-3m",
+        "number": "227",
+        "spinor": false,
+        "num symmetries": 48,
+        "cells match": false,
+        "symmetries": {
+            "1": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -0.10612085575092368,
+                        -0.3144421034108968,
+                        0.9433263102326905
+                    ]
+                },
+                "angle str": " 0 ",
+                "angle pi": 0.0,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                }
+            },
+            "2": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -9.367210701873007e-18,
+                        -5.551115123125783e-17,
+                        1.0
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        4.440892098500626e-16,
+                        0.0,
+                        0.49999999999999956
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.24999999999999983,
+                        0.24999999999999994,
+                        2.2204460492503136e-16
+                    ]
+                }
+            },
+            "3": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        9.367210701873002e-18,
+                        1.0,
+                        -5.551115123125783e-17
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        4.440892098500626e-16,
+                        0.49999999999999956,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.24999999999999983,
+                        2.2204460492503136e-16,
+                        0.24999999999999994
+                    ]
+                }
+            },
+            "4": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        1.0,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.4999999999999999,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.2499999999999999,
+                        0.2499999999999999
+                    ]
+                }
+            },
+            "5": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5773502691896258,
+                        0.5773502691896258,
+                        0.5773502691896258
+                    ]
+                },
+                "angle str": "2/3 pi",
+                "angle pi": 0.6666666666666666,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        5.551115123125784e-17,
+                        5.551115123125784e-17,
+                        1.1102230246251568e-16
+                    ]
+                }
+            },
+            "6": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -0.5773502691896255,
+                        0.5773502691896258,
+                        -0.5773502691896261
+                    ]
+                },
+                "angle str": "2/3 pi",
+                "angle pi": 0.6666666666666666,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.4999999999999998,
+                        4.440892098500626e-16,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.775557561562892e-16,
+                        0.2499999999999999,
+                        0.25000000000000006
+                    ]
+                }
+            },
+            "7": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -0.5773502691896258,
+                        0.5773502691896257,
+                        0.5773502691896258
+                    ]
+                },
+                "angle str": "-2/3 pi",
+                "angle pi": -0.6666666666666666,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        4.440892098500626e-16,
+                        0.49999999999999956
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.25,
+                        0.24999999999999978,
+                        2.2204460492503136e-16
+                    ]
+                }
+            },
+            "8": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -0.5773502691896256,
+                        -0.5773502691896256,
+                        0.577350269189626
+                    ]
+                },
+                "angle str": "2/3 pi",
+                "angle pi": 0.6666666666666666,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        4.440892098500626e-16,
+                        0.49999999999999956,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.24999999999999978,
+                        1.6653345369377353e-16,
+                        0.24999999999999994
+                    ]
+                }
+            },
+            "9": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -0.5773502691896264,
+                        -0.5773502691896252,
+                        -0.5773502691896258
+                    ]
+                },
+                "angle str": "2/3 pi",
+                "angle pi": 0.6666666666666666,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        5.551115123125784e-17,
+                        1.1102230246251568e-16,
+                        5.551115123125784e-17
+                    ]
+                }
+            },
+            "10": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5773502691896255,
+                        -0.577350269189626,
+                        -0.5773502691896257
+                    ]
+                },
+                "angle str": "-2/3 pi",
+                "angle pi": -0.6666666666666666,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.49999999999999956,
+                        2.220446049250313e-16
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.2499999999999999,
+                        1.1102230246251568e-16,
+                        0.24999999999999978
+                    ]
+                }
+            },
+            "11": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5773502691896264,
+                        0.5773502691896252,
+                        -0.5773502691896258
+                    ]
+                },
+                "angle str": "2/3 pi",
+                "angle pi": 0.6666666666666666,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.4999999999999998,
+                        0.0,
+                        2.220446049250313e-16
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        1.6653345369377353e-16,
+                        0.24999999999999994,
+                        0.2499999999999999
+                    ]
+                }
+            },
+            "12": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5773502691896255,
+                        -0.577350269189626,
+                        0.5773502691896257
+                    ]
+                },
+                "angle str": "2/3 pi",
+                "angle pi": 0.6666666666666666,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        4.440892098500626e-16,
+                        0.0,
+                        0.49999999999999956
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.24999999999999978,
+                        0.24999999999999994,
+                        1.6653345369377353e-16
+                    ]
+                }
+            },
+            "13": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.7071067811865475,
+                        0.7071067811865475,
+                        1.3247236416195201e-17
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            1,
+                            1,
+                            1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        0.0,
+                        0.5000000000000002
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.2500000000000002,
+                        0.2500000000000002,
+                        0.0
+                    ]
+                }
+            },
+            "14": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.7071067811865475,
+                        -0.7071067811865475,
+                        1.3247236416195201e-17
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -5.551115123125784e-17,
+                        5.551115123125784e-17,
+                        0.0
+                    ]
+                }
+            },
+            "15": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        -1.873442140374601e-17,
+                        1.0
+                    ]
+                },
+                "angle str": "-1/2 pi",
+                "angle pi": -0.5,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            1,
+                            1,
+                            1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.5000000000000004,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.25000000000000033,
+                        -5.551115123125784e-17,
+                        0.2500000000000003
+                    ]
+                }
+            },
+            "16": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -1.8734421403746008e-17,
+                        0.0,
+                        1.0
+                    ]
+                },
+                "angle str": "1/2 pi",
+                "angle pi": 0.5,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            1,
+                            1
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5000000000000004,
+                        0.0,
+                        5.551115123125783e-17
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -2.775557561562892e-17,
+                        0.2500000000000002,
+                        0.2500000000000003
+                    ]
+                }
+            },
+            "17": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -1.0,
+                        1.5407439555097887e-33,
+                        -1.8734421403746014e-17
+                    ]
+                },
+                "angle str": "1/2 pi",
+                "angle pi": 0.5,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            1,
+                            1,
+                            1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.0,
+                        0.5000000000000001
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.2500000000000001,
+                        0.2500000000000001,
+                        -1.1102230246251568e-16
+                    ]
+                }
+            },
+            "18": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        -0.7071067811865475,
+                        -0.7071067811865475
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            1,
+                            1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5000000000000009,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.2500000000000005,
+                        0.2500000000000005
+                    ]
+                }
+            },
+            "19": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -1.3247236416195201e-17,
+                        -0.7071067811865475,
+                        0.7071067811865476
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                }
+            },
+            "20": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -1.0,
+                        -1.873442140374601e-17,
+                        0.0
+                    ]
+                },
+                "angle str": "-1/2 pi",
+                "angle pi": -0.5,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            1,
+                            1,
+                            1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.5000000000000004,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.2500000000000003,
+                        -1.1102230246251568e-16,
+                        0.2500000000000003
+                    ]
+                }
+            },
+            "21": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        -1.0,
+                        0.0
+                    ]
+                },
+                "angle str": "-1/2 pi",
+                "angle pi": -0.5,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            1,
+                            1,
+                            1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        1.1102230246251565e-16,
+                        0.0,
+                        0.5000000000000004
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.25000000000000033,
+                        0.25000000000000033,
+                        0.0
+                    ]
+                }
+            },
+            "22": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.7071067811865475,
+                        0.0,
+                        0.7071067811865475
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            1,
+                            1,
+                            1
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        0.5000000000000002,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.2500000000000002,
+                        0.0,
+                        0.2500000000000002
+                    ]
+                }
+            },
+            "23": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        1.0,
+                        0.0
+                    ]
+                },
+                "angle str": "-1/2 pi",
+                "angle pi": -0.5,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            1,
+                            1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5000000000000009,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -5.551115123125784e-17,
+                        0.2500000000000005,
+                        0.25000000000000044
+                    ]
+                }
+            },
+            "24": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.7071067811865475,
+                        0.0,
+                        -0.7071067811865475
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": false,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -5.551115123125784e-17,
+                        -1.1102230246251568e-16,
+                        -5.551115123125784e-17
+                    ]
+                }
+            },
+            "25": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.10612085575092368,
+                        -0.3144421034108968,
+                        0.9433263102326905
+                    ]
+                },
+                "angle str": " 0 ",
+                "angle pi": 0.0,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                }
+            },
+            "26": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -1.2006789473230457e-16,
+                        -1.6258839764163473e-17,
+                        -1.0
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            1,
+                            1,
+                            1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        4.440892098500626e-16,
+                        0.0,
+                        0.5000000000000001
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.2500000000000001,
+                        0.25000000000000033,
+                        1.1102230246251568e-16
+                    ]
+                }
+            },
+            "27": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        -1.0,
+                        0.0
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            1,
+                            1,
+                            1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        0.5000000000000002,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.25000000000000017,
+                        0.0,
+                        0.2500000000000003
+                    ]
+                }
+            },
+            "28": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        1.0,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            1,
+                            1
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5000000000000002,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.25000000000000017,
+                        0.25000000000000017
+                    ]
+                }
+            },
+            "29": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5773502691896258,
+                        0.5773502691896258,
+                        0.5773502691896258
+                    ]
+                },
+                "angle str": "2/3 pi",
+                "angle pi": 0.6666666666666666,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -5.551115123125784e-17,
+                        -5.551115123125784e-17,
+                        -1.1102230246251568e-16
+                    ]
+                }
+            },
+            "30": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5773502691896256,
+                        -0.5773502691896256,
+                        0.5773502691896258
+                    ]
+                },
+                "angle str": "-2/3 pi",
+                "angle pi": -0.6666666666666666,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            1,
+                            1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5000000000000004,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -5.551115123125784e-17,
+                        0.2500000000000002,
+                        0.2500000000000003
+                    ]
+                }
+            },
+            "31": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.577350269189626,
+                        -0.5773502691896262,
+                        -0.5773502691896252
+                    ]
+                },
+                "angle str": "2/3 pi",
+                "angle pi": 0.6666666666666666,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            1,
+                            1,
+                            1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        4.440892098500626e-16,
+                        0.0,
+                        0.5000000000000001
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.25000000000000017,
+                        0.2500000000000003,
+                        1.1102230246251568e-16
+                    ]
+                }
+            },
+            "32": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -0.5773502691896256,
+                        -0.577350269189626,
+                        0.5773502691896258
+                    ]
+                },
+                "angle str": "2/3 pi",
+                "angle pi": 0.6666666666666666,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            1,
+                            1,
+                            1
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.5000000000000001,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.25000000000000017,
+                        -5.551115123125784e-17,
+                        0.2500000000000001
+                    ]
+                }
+            },
+            "33": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5773502691896262,
+                        0.5773502691896253,
+                        0.5773502691896258
+                    ]
+                },
+                "angle str": "-2/3 pi",
+                "angle pi": -0.6666666666666666,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -5.551115123125784e-17,
+                        -1.1102230246251568e-16,
+                        -5.551115123125784e-17
+                    ]
+                }
+            },
+            "34": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5773502691896256,
+                        -0.5773502691896258,
+                        -0.5773502691896256
+                    ]
+                },
+                "angle str": "-2/3 pi",
+                "angle pi": -0.6666666666666666,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            1,
+                            1,
+                            1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        0.5000000000000002,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.2500000000000002,
+                        0.0,
+                        0.2500000000000002
+                    ]
+                }
+            },
+            "35": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5773502691896262,
+                        0.5773502691896253,
+                        -0.5773502691896258
+                    ]
+                },
+                "angle str": "2/3 pi",
+                "angle pi": 0.6666666666666666,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            1,
+                            1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5000000000000004,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -5.551115123125784e-17,
+                        0.2500000000000003,
+                        0.2500000000000002
+                    ]
+                }
+            },
+            "36": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5773502691896256,
+                        -0.5773502691896258,
+                        0.5773502691896256
+                    ]
+                },
+                "angle str": "2/3 pi",
+                "angle pi": 0.6666666666666666,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            1,
+                            1,
+                            1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.0,
+                        0.5000000000000001
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.25000000000000017,
+                        0.2500000000000001,
+                        -5.551115123125784e-17
+                    ]
+                }
+            },
+            "37": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -0.7071067811865475,
+                        -0.7071067811865475,
+                        -1.3247236416195201e-17
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.0,
+                        0.4999999999999999
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.24999999999999994,
+                        0.24999999999999994,
+                        0.0
+                    ]
+                }
+            },
+            "38": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.7071067811865475,
+                        -0.7071067811865475,
+                        1.3247236416195201e-17
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        4.440892098500626e-16,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        5.551115123125784e-17,
+                        1.6653345369377353e-16,
+                        2.2204460492503136e-16
+                    ]
+                }
+            },
+            "39": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        -1.873442140374601e-17,
+                        1.0
+                    ]
+                },
+                "angle str": "-1/2 pi",
+                "angle pi": -0.5,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        0.4999999999999999,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.24999999999999994,
+                        5.551115123125784e-17,
+                        0.25
+                    ]
+                }
+            },
+            "40": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -1.873442140374601e-17,
+                        0.0,
+                        1.0
+                    ]
+                },
+                "angle str": "1/2 pi",
+                "angle pi": 0.5,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.4999999999999998,
+                        1.1102230246251565e-16,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        1.1102230246251568e-16,
+                        0.2499999999999999,
+                        0.2499999999999999
+                    ]
+                }
+            },
+            "41": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -1.0,
+                        1.5407439555097887e-33,
+                        -1.8734421403746014e-17
+                    ]
+                },
+                "angle str": "1/2 pi",
+                "angle pi": 0.5,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        0.0,
+                        0.4999999999999998
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.24999999999999994,
+                        0.24999999999999994,
+                        1.1102230246251568e-16
+                    ]
+                }
+            },
+            "42": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        -0.7071067811865475,
+                        -0.7071067811865475
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5000000000000001,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.25,
+                        0.25
+                    ]
+                }
+            },
+            "43": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -1.3247236416195201e-17,
+                        -0.7071067811865475,
+                        0.7071067811865476
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.0,
+                        2.220446049250313e-16
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        1.1102230246251568e-16,
+                        1.1102230246251568e-16,
+                        0.0
+                    ]
+                }
+            },
+            "44": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -1.0,
+                        -1.873442140374601e-17,
+                        0.0
+                    ]
+                },
+                "angle str": "-1/2 pi",
+                "angle pi": -0.5,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        0.4999999999999999,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.25,
+                        1.1102230246251568e-16,
+                        0.25
+                    ]
+                }
+            },
+            "45": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        -1.0,
+                        0.0
+                    ]
+                },
+                "angle str": "-1/2 pi",
+                "angle pi": -0.5,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        0.0,
+                        0.4999999999999999
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.24999999999999994,
+                        0.25,
+                        5.551115123125784e-17
+                    ]
+                }
+            },
+            "46": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -0.7071067811865475,
+                        0.0,
+                        -0.7071067811865475
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ],
+                        [
+                            0,
+                            0,
+                            1
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        0.49999999999999956,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.24999999999999978,
+                        0.0,
+                        0.24999999999999978
+                    ]
+                }
+            },
+            "47": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0,
+                        1.0,
+                        0.0
+                    ]
+                },
+                "angle str": "-1/2 pi",
+                "angle pi": -0.5,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            -1,
+                            -1,
+                            -1
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.5000000000000002,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            0,
+                            -1,
+                            0
+                        ],
+                        [
+                            -1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        5.551115123125784e-17,
+                        0.25000000000000006,
+                        0.2500000000000001
+                    ]
+                }
+            },
+            "48": {
+                "axis": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        -0.7071067811865475,
+                        0.0,
+                        0.7071067811865475
+                    ]
+                },
+                "angle str": "1 pi",
+                "angle pi": 1.0,
+                "inversion": true,
+                "sign": 1,
+                "rotation matrix": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        2.220446049250313e-16,
+                        2.220446049250313e-16,
+                        0.0
+                    ]
+                },
+                "rotation matrix refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "int64",
+                    "data": [
+                        [
+                            0,
+                            0,
+                            1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ],
+                        [
+                            1,
+                            0,
+                            0
+                        ]
+                    ]
+                },
+                "translation refUC": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        1.6653345369377353e-16,
+                        1.1102230246251568e-16,
+                        1.6653345369377353e-16
+                    ]
+                }
+            }
+        },
+        "magnetic": false
+    },
+    "characters and irreps": [
+        {
+            "subspace": {
+                "kpoints line": {
+                    "@module": "numpy",
+                    "@class": "array",
+                    "dtype": "float64",
+                    "data": [
+                        0.0
+                    ]
+                },
+                "k points": [
+                    {
+                        "k": {
+                            "@module": "numpy",
+                            "@class": "array",
+                            "dtype": "float64",
+                            "data": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        },
+                        "k_refUC": {
+                            "@module": "numpy",
+                            "@class": "array",
+                            "dtype": "float64",
+                            "data": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        },
+                        "symmetries": [
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20,
+                            21,
+                            22,
+                            23,
+                            24,
+                            25,
+                            26,
+                            27,
+                            28,
+                            29,
+                            30,
+                            31,
+                            32,
+                            33,
+                            34,
+                            35,
+                            36,
+                            37,
+                            38,
+                            39,
+                            40,
+                            41,
+                            42,
+                            43,
+                            44,
+                            45,
+                            46,
+                            47,
+                            48
+                        ],
+                        "energies_mean": {
+                            "@module": "numpy",
+                            "@class": "array",
+                            "dtype": "float64",
+                            "data": [
+                                -6.232366742297985,
+                                5.585635402015085,
+                                8.13919228404785,
+                                8.720646791009901
+                            ]
+                        },
+                        "energies_raw": {
+                            "@module": "numpy",
+                            "@class": "array",
+                            "dtype": "float64",
+                            "data": [
+                                -6.232366742297985,
+                                5.585635402015085,
+                                5.585635402015085,
+                                5.585635402015085,
+                                8.13919228404785,
+                                8.13919228404785,
+                                8.13919228404785,
+                                8.720646791009901
+                            ]
+                        },
+                        "dimensions": {
+                            "@module": "numpy",
+                            "@class": "array",
+                            "dtype": "int64",
+                            "data": [
+                                1,
+                                3,
+                                3,
+                                1
+                            ]
+                        },
+                        "irreps": [
+                            {
+                                "GM1+": [
+                                    1.0000000000000044,
+                                    -4.521098262287809e-32
+                                ]
+                            },
+                            {
+                                "GM5+": [
+                                    1.0000000000000007,
+                                    -9.759501125364116e-30
+                                ]
+                            },
+                            {
+                                "GM4-": [
+                                    1.0000000000000009,
+                                    -1.2777405239821174e-30
+                                ]
+                            },
+                            {
+                                "GM2-": [
+                                    1.0000000000000018,
+                                    -3.200683482921653e-30
+                                ]
+                            }
+                        ],
+                        "characters": {
+                            "@module": "numpy",
+                            "@class": "array",
+                            "dtype": "complex128",
+                            "data": [
+                                [
+                                    [
+                                        1.0000000000000044,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000042,
+                                        1.0000000000000044,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000042,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044
+                                    ],
+                                    [
+                                        3.000000000000002,
+                                        -1.0000000000000022,
+                                        -0.9999999999999977,
+                                        -1.0000000000000024,
+                                        -2.4424906541753444e-15,
+                                        3.3306690738754696e-16,
+                                        -6.661338147750939e-16,
+                                        2.581268532253489e-15,
+                                        -1.6653345369377348e-15,
+                                        -9.43689570931383e-16,
+                                        2.3314683517128287e-15,
+                                        4.996003610813204e-16,
+                                        1.0,
+                                        1.0000000000000004,
+                                        -1.0,
+                                        -0.9999999999999998,
+                                        -0.9999999999999999,
+                                        1.000000000000003,
+                                        0.9999999999999977,
+                                        -1.0000000000000002,
+                                        -1.0000000000000024,
+                                        1.000000000000004,
+                                        -1.000000000000002,
+                                        0.9999999999999998,
+                                        3.0000000000000018,
+                                        -1.0000000000000022,
+                                        -0.9999999999999977,
+                                        -1.0000000000000027,
+                                        -2.3314683517128287e-15,
+                                        2.7755575615628914e-16,
+                                        -1.6653345369377348e-16,
+                                        2.3037127760972e-15,
+                                        -1.7763568394002505e-15,
+                                        -8.881784197001252e-16,
+                                        2.7200464103316335e-15,
+                                        2.7755575615628914e-16,
+                                        0.9999999999999999,
+                                        0.9999999999999999,
+                                        -1.0,
+                                        -0.9999999999999996,
+                                        -0.9999999999999998,
+                                        1.000000000000003,
+                                        0.9999999999999976,
+                                        -1.0,
+                                        -1.000000000000002,
+                                        1.000000000000004,
+                                        -1.0000000000000022,
+                                        0.9999999999999998
+                                    ],
+                                    [
+                                        3.000000000000003,
+                                        -0.9999999999999996,
+                                        -1.0000000000000027,
+                                        -1.0000000000000004,
+                                        5.551115123125783e-16,
+                                        -1.1657341758564144e-15,
+                                        -7.355227538141662e-16,
+                                        1.887379141862766e-15,
+                                        3.3306690738754696e-16,
+                                        -7.91033905045424e-16,
+                                        1.4432899320127035e-15,
+                                        -1.7208456881689926e-15,
+                                        -1.0,
+                                        -1.000000000000003,
+                                        1.0000000000000018,
+                                        1.0000000000000016,
+                                        1.0000000000000018,
+                                        -1.0000000000000013,
+                                        -1.0000000000000013,
+                                        1.0000000000000018,
+                                        0.9999999999999996,
+                                        -1.0000000000000009,
+                                        1.0,
+                                        -0.999999999999999,
+                                        -3.0000000000000036,
+                                        0.9999999999999991,
+                                        1.0000000000000027,
+                                        1.0,
+                                        -8.326672684688674e-16,
+                                        1.3877787807814457e-15,
+                                        7.216449660063518e-16,
+                                        -1.9984014443252818e-15,
+                                        -4.440892098500626e-16,
+                                        7.771561172376096e-16,
+                                        -1.1102230246251565e-15,
+                                        1.5543122344752192e-15,
+                                        0.9999999999999999,
+                                        1.000000000000003,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.0000000000000016,
+                                        1.0000000000000009,
+                                        1.0000000000000016,
+                                        -1.0000000000000016,
+                                        -0.9999999999999994,
+                                        1.0000000000000007,
+                                        -0.9999999999999999,
+                                        0.9999999999999986
+                                    ],
+                                    [
+                                        1.000000000000002,
+                                        1.000000000000002,
+                                        1.000000000000002,
+                                        1.000000000000002,
+                                        1.0000000000000018,
+                                        1.000000000000002,
+                                        1.000000000000002,
+                                        1.000000000000002,
+                                        1.0000000000000016,
+                                        1.0000000000000018,
+                                        1.000000000000002,
+                                        1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.0000000000000018,
+                                        -1.0000000000000018,
+                                        -1.000000000000002,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.0000000000000022,
+                                        -1.000000000000002,
+                                        -1.000000000000002,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.000000000000002,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.0000000000000018,
+                                        -1.0000000000000022,
+                                        1.0000000000000018,
+                                        1.000000000000002,
+                                        1.0000000000000022,
+                                        1.0000000000000018,
+                                        1.0000000000000022,
+                                        1.0000000000000022,
+                                        1.0000000000000016,
+                                        1.0000000000000018,
+                                        1.000000000000002,
+                                        1.0000000000000018,
+                                        1.000000000000002,
+                                        1.0000000000000018
+                                    ]
+                                ],
+                                [
+                                    [
+                                        0.0,
+                                        -2.617360346376492e-31,
+                                        3.0492214727102687e-31,
+                                        9.726058625802838e-35,
+                                        1.2260227403935134e-31,
+                                        -2.6506625017380505e-31,
+                                        -8.751722949816923e-32,
+                                        2.5595637172770784e-32,
+                                        -2.0763794276009657e-32,
+                                        2.444763645931988e-31,
+                                        1.8708654470124616e-31,
+                                        1.9218352567529403e-32,
+                                        2.8998867365033625e-31,
+                                        4.9265894312105327e-32,
+                                        -4.0330655388289936e-32,
+                                        -1.48506357991042e-32,
+                                        3.843211280923793e-32,
+                                        1.2974078894971806e-31,
+                                        1.6442778245103694e-35,
+                                        1.2362806036838878e-31,
+                                        2.56975782836602e-31,
+                                        -1.0383408906391933e-31,
+                                        5.067311584795193e-31,
+                                        0.0,
+                                        2.8993935505016353e-35,
+                                        4.251049879807891e-31,
+                                        -1.954967318081935e-31,
+                                        3.391009927479135e-32,
+                                        0.0,
+                                        2.2467649643968554e-31,
+                                        -3.653816779063008e-32,
+                                        -9.597387636629388e-33,
+                                        0.0,
+                                        1.5557163078714488e-31,
+                                        -4.006258830968873e-32,
+                                        6.761614338319751e-32,
+                                        -1.3068925787251413e-35,
+                                        -4.17302838183774e-32,
+                                        1.2402693058087773e-31,
+                                        5.727348268541969e-33,
+                                        -8.266149743379252e-34,
+                                        1.7833994176401103e-35,
+                                        7.024990129169422e-32,
+                                        -1.7735320609199188e-32,
+                                        -7.075471256520905e-32,
+                                        1.1540415789197808e-35,
+                                        -7.826676707050145e-32,
+                                        4.952809677592188e-32
+                                    ],
+                                    [
+                                        0.0,
+                                        -3.1094511932878724e-29,
+                                        1.5570413594869054e-29,
+                                        1.813127522835612e-32,
+                                        3.435581389298442e-29,
+                                        3.048688506216468e-29,
+                                        2.226546336960311e-29,
+                                        -9.94369008558167e-30,
+                                        1.9844020731520593e-29,
+                                        3.192492509764408e-29,
+                                        4.1537635785823805e-29,
+                                        -6.629414578287954e-30,
+                                        -7.195867602977806e-29,
+                                        1.0185755895776555e-29,
+                                        -3.021982890429708e-29,
+                                        -3.541726824123139e-29,
+                                        -2.273608928154526e-29,
+                                        -7.472400944568425e-30,
+                                        3.420316810804409e-33,
+                                        -7.620873422608225e-29,
+                                        -4.503784485124603e-29,
+                                        -3.8169454615261436e-29,
+                                        -1.0804370643319905e-28,
+                                        0.0,
+                                        3.2996588084620797e-32,
+                                        -5.846635376995259e-29,
+                                        -2.0496286409458495e-29,
+                                        -1.962578456659097e-30,
+                                        0.0,
+                                        -5.0196397675723833e-29,
+                                        -5.084756078991917e-29,
+                                        -8.300372734087306e-30,
+                                        0.0,
+                                        -6.028110256229032e-29,
+                                        -2.796691808441872e-29,
+                                        -1.4986402333359366e-29,
+                                        -6.696620197973584e-33,
+                                        4.220260103939753e-29,
+                                        1.5696540377130363e-29,
+                                        2.8691273192737537e-29,
+                                        -3.401497648771579e-30,
+                                        -3.588252525537689e-33,
+                                        4.9217300788439606e-29,
+                                        -1.1354484264858199e-29,
+                                        -7.664586829681286e-30,
+                                        1.0818397036880019e-32,
+                                        -1.9949995136178412e-29,
+                                        7.227057633201965e-29
+                                    ],
+                                    [
+                                        0.0,
+                                        1.889524159052104e-29,
+                                        1.8114604925832576e-29,
+                                        9.95408616276313e-35,
+                                        3.6287166425138095e-30,
+                                        8.996087383838036e-30,
+                                        1.4209660088333162e-29,
+                                        2.2425428284895493e-29,
+                                        6.084349050272822e-30,
+                                        1.0336140634689987e-29,
+                                        1.333582763356748e-29,
+                                        1.3918976322097982e-29,
+                                        2.691152172102855e-29,
+                                        3.362887152674223e-31,
+                                        1.0572706897962463e-29,
+                                        1.0417242409811976e-29,
+                                        7.781095658756792e-30,
+                                        9.834426386182758e-30,
+                                        -1.7326457592702288e-32,
+                                        2.601639869883971e-29,
+                                        2.229261117653648e-29,
+                                        1.186089631537605e-29,
+                                        4.6468054442779387e-29,
+                                        0.0,
+                                        -1.4482936758063174e-32,
+                                        3.0976703339064857e-29,
+                                        1.1635289091896742e-29,
+                                        2.5774921690367238e-30,
+                                        0.0,
+                                        2.0125934957985018e-29,
+                                        1.58976501807891e-29,
+                                        3.0984550376216485e-30,
+                                        0.0,
+                                        2.23664695554687e-29,
+                                        1.0438199287667645e-29,
+                                        6.0690833518265466e-30,
+                                        2.7357749209293633e-33,
+                                        1.2317106237167468e-29,
+                                        8.550901095254364e-30,
+                                        4.940575390997587e-30,
+                                        6.76712499926574e-30,
+                                        1.5057729985728256e-33,
+                                        3.740647332148543e-30,
+                                        1.1727199208436123e-29,
+                                        1.1487512501369841e-29,
+                                        -5.250463067382829e-34,
+                                        -1.3014631701527328e-30,
+                                        4.5966351479017925e-30
+                                    ],
+                                    [
+                                        0.0,
+                                        6.345811272970573e-30,
+                                        -4.163266209821428e-31,
+                                        1.3038583339320813e-34,
+                                        2.3670190591660606e-30,
+                                        7.678968756577125e-30,
+                                        5.03409424208573e-30,
+                                        2.8995659602580704e-30,
+                                        4.134482490909905e-30,
+                                        -1.0771146895341725e-30,
+                                        2.3295175920301954e-31,
+                                        2.9918087887185086e-30,
+                                        -2.2707989220597283e-30,
+                                        1.041301232286088e-30,
+                                        -7.527659970095213e-30,
+                                        -6.902563389497427e-30,
+                                        -1.8509358968527977e-30,
+                                        -1.2271569701906444e-29,
+                                        2.495518083066877e-32,
+                                        -6.313424052616717e-30,
+                                        -4.778075898295847e-30,
+                                        -6.894108293730832e-30,
+                                        -9.56631822405399e-30,
+                                        0.0,
+                                        4.241183617766813e-34,
+                                        -5.314754144813483e-31,
+                                        -7.570600778730751e-30,
+                                        -2.595214627166331e-30,
+                                        0.0,
+                                        -4.407925892758638e-30,
+                                        -6.816376943031295e-30,
+                                        -2.204598042467181e-30,
+                                        0.0,
+                                        -3.796976903890512e-30,
+                                        -7.526759917580676e-30,
+                                        -1.2895972834876793e-30,
+                                        2.866325425045066e-34,
+                                        8.220731345300486e-30,
+                                        3.7550894322328584e-31,
+                                        1.8502450353129324e-30,
+                                        1.6625165186165556e-30,
+                                        -7.085879946756749e-35,
+                                        3.4324836592881036e-30,
+                                        2.5154328381607678e-30,
+                                        3.2088672530413484e-30,
+                                        9.481067235992242e-34,
+                                        5.848242381781631e-31,
+                                        7.54134244222014e-30
+                                    ]
+                                ]
+                            ]
+                        },
+                        "characters refUC": {
+                            "@module": "numpy",
+                            "@class": "array",
+                            "dtype": "complex128",
+                            "data": [
+                                [
+                                    [
+                                        1.0000000000000044,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000042,
+                                        1.0000000000000044,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000042,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000047,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044,
+                                        1.0000000000000044
+                                    ],
+                                    [
+                                        3.000000000000002,
+                                        -1.0000000000000022,
+                                        -0.9999999999999977,
+                                        -1.0000000000000024,
+                                        -2.4424906541753444e-15,
+                                        3.3306690738754696e-16,
+                                        -6.661338147750939e-16,
+                                        2.581268532253489e-15,
+                                        -1.6653345369377348e-15,
+                                        -9.43689570931383e-16,
+                                        2.3314683517128287e-15,
+                                        4.996003610813204e-16,
+                                        1.0,
+                                        1.0000000000000004,
+                                        -1.0,
+                                        -0.9999999999999998,
+                                        -0.9999999999999999,
+                                        1.000000000000003,
+                                        0.9999999999999977,
+                                        -1.0000000000000002,
+                                        -1.0000000000000024,
+                                        1.000000000000004,
+                                        -1.000000000000002,
+                                        0.9999999999999998,
+                                        3.0000000000000018,
+                                        -1.0000000000000022,
+                                        -0.9999999999999977,
+                                        -1.0000000000000027,
+                                        -2.3314683517128287e-15,
+                                        2.7755575615628914e-16,
+                                        -1.6653345369377348e-16,
+                                        2.3037127760972e-15,
+                                        -1.7763568394002505e-15,
+                                        -8.881784197001252e-16,
+                                        2.7200464103316335e-15,
+                                        2.7755575615628914e-16,
+                                        0.9999999999999999,
+                                        0.9999999999999999,
+                                        -1.0,
+                                        -0.9999999999999996,
+                                        -0.9999999999999998,
+                                        1.000000000000003,
+                                        0.9999999999999976,
+                                        -1.0,
+                                        -1.000000000000002,
+                                        1.000000000000004,
+                                        -1.0000000000000022,
+                                        0.9999999999999998
+                                    ],
+                                    [
+                                        3.000000000000003,
+                                        -0.9999999999999996,
+                                        -1.0000000000000027,
+                                        -1.0000000000000004,
+                                        5.551115123125783e-16,
+                                        -1.1657341758564144e-15,
+                                        -7.355227538141662e-16,
+                                        1.887379141862766e-15,
+                                        3.3306690738754696e-16,
+                                        -7.91033905045424e-16,
+                                        1.4432899320127035e-15,
+                                        -1.7208456881689926e-15,
+                                        -1.0,
+                                        -1.000000000000003,
+                                        1.0000000000000018,
+                                        1.0000000000000016,
+                                        1.0000000000000018,
+                                        -1.0000000000000013,
+                                        -1.0000000000000013,
+                                        1.0000000000000018,
+                                        0.9999999999999996,
+                                        -1.0000000000000009,
+                                        1.0,
+                                        -0.999999999999999,
+                                        -3.0000000000000036,
+                                        0.9999999999999991,
+                                        1.0000000000000027,
+                                        1.0,
+                                        -8.326672684688674e-16,
+                                        1.3877787807814457e-15,
+                                        7.216449660063518e-16,
+                                        -1.9984014443252818e-15,
+                                        -4.440892098500626e-16,
+                                        7.771561172376096e-16,
+                                        -1.1102230246251565e-15,
+                                        1.5543122344752192e-15,
+                                        0.9999999999999999,
+                                        1.000000000000003,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.0000000000000016,
+                                        1.0000000000000009,
+                                        1.0000000000000016,
+                                        -1.0000000000000016,
+                                        -0.9999999999999994,
+                                        1.0000000000000007,
+                                        -0.9999999999999999,
+                                        0.9999999999999986
+                                    ],
+                                    [
+                                        1.000000000000002,
+                                        1.000000000000002,
+                                        1.000000000000002,
+                                        1.000000000000002,
+                                        1.0000000000000018,
+                                        1.000000000000002,
+                                        1.000000000000002,
+                                        1.000000000000002,
+                                        1.0000000000000016,
+                                        1.0000000000000018,
+                                        1.000000000000002,
+                                        1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.0000000000000018,
+                                        -1.0000000000000018,
+                                        -1.000000000000002,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.0000000000000022,
+                                        -1.000000000000002,
+                                        -1.000000000000002,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.000000000000002,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.000000000000002,
+                                        -1.0000000000000018,
+                                        -1.0000000000000018,
+                                        -1.0000000000000022,
+                                        1.0000000000000018,
+                                        1.000000000000002,
+                                        1.0000000000000022,
+                                        1.0000000000000018,
+                                        1.0000000000000022,
+                                        1.0000000000000022,
+                                        1.0000000000000016,
+                                        1.0000000000000018,
+                                        1.000000000000002,
+                                        1.0000000000000018,
+                                        1.000000000000002,
+                                        1.0000000000000018
+                                    ]
+                                ],
+                                [
+                                    [
+                                        0.0,
+                                        -2.617360346376492e-31,
+                                        3.0492214727102687e-31,
+                                        9.726058625802838e-35,
+                                        1.2260227403935134e-31,
+                                        -2.6506625017380505e-31,
+                                        -8.751722949816923e-32,
+                                        2.5595637172770784e-32,
+                                        -2.0763794276009657e-32,
+                                        2.444763645931988e-31,
+                                        1.8708654470124616e-31,
+                                        1.9218352567529403e-32,
+                                        2.8998867365033625e-31,
+                                        4.9265894312105327e-32,
+                                        -4.0330655388289936e-32,
+                                        -1.48506357991042e-32,
+                                        3.843211280923793e-32,
+                                        1.2974078894971806e-31,
+                                        1.6442778245103694e-35,
+                                        1.2362806036838878e-31,
+                                        2.56975782836602e-31,
+                                        -1.0383408906391933e-31,
+                                        5.067311584795193e-31,
+                                        0.0,
+                                        2.8993935505016353e-35,
+                                        4.251049879807891e-31,
+                                        -1.954967318081935e-31,
+                                        3.391009927479135e-32,
+                                        0.0,
+                                        2.2467649643968554e-31,
+                                        -3.653816779063008e-32,
+                                        -9.597387636629388e-33,
+                                        0.0,
+                                        1.5557163078714488e-31,
+                                        -4.006258830968873e-32,
+                                        6.761614338319751e-32,
+                                        -1.3068925787251413e-35,
+                                        -4.17302838183774e-32,
+                                        1.2402693058087773e-31,
+                                        5.727348268541969e-33,
+                                        -8.266149743379252e-34,
+                                        1.7833994176401103e-35,
+                                        7.024990129169422e-32,
+                                        -1.7735320609199188e-32,
+                                        -7.075471256520905e-32,
+                                        1.1540415789197808e-35,
+                                        -7.826676707050145e-32,
+                                        4.952809677592188e-32
+                                    ],
+                                    [
+                                        0.0,
+                                        -3.1094511932878724e-29,
+                                        1.5570413594869054e-29,
+                                        1.813127522835612e-32,
+                                        3.435581389298442e-29,
+                                        3.048688506216468e-29,
+                                        2.226546336960311e-29,
+                                        -9.94369008558167e-30,
+                                        1.9844020731520593e-29,
+                                        3.192492509764408e-29,
+                                        4.1537635785823805e-29,
+                                        -6.629414578287954e-30,
+                                        -7.195867602977806e-29,
+                                        1.0185755895776555e-29,
+                                        -3.021982890429708e-29,
+                                        -3.541726824123139e-29,
+                                        -2.273608928154526e-29,
+                                        -7.472400944568425e-30,
+                                        3.420316810804409e-33,
+                                        -7.620873422608225e-29,
+                                        -4.503784485124603e-29,
+                                        -3.8169454615261436e-29,
+                                        -1.0804370643319905e-28,
+                                        0.0,
+                                        3.2996588084620797e-32,
+                                        -5.846635376995259e-29,
+                                        -2.0496286409458495e-29,
+                                        -1.962578456659097e-30,
+                                        0.0,
+                                        -5.0196397675723833e-29,
+                                        -5.084756078991917e-29,
+                                        -8.300372734087306e-30,
+                                        0.0,
+                                        -6.028110256229032e-29,
+                                        -2.796691808441872e-29,
+                                        -1.4986402333359366e-29,
+                                        -6.696620197973584e-33,
+                                        4.220260103939753e-29,
+                                        1.5696540377130363e-29,
+                                        2.8691273192737537e-29,
+                                        -3.401497648771579e-30,
+                                        -3.588252525537689e-33,
+                                        4.9217300788439606e-29,
+                                        -1.1354484264858199e-29,
+                                        -7.664586829681286e-30,
+                                        1.0818397036880019e-32,
+                                        -1.9949995136178412e-29,
+                                        7.227057633201965e-29
+                                    ],
+                                    [
+                                        0.0,
+                                        1.889524159052104e-29,
+                                        1.8114604925832576e-29,
+                                        9.95408616276313e-35,
+                                        3.6287166425138095e-30,
+                                        8.996087383838036e-30,
+                                        1.4209660088333162e-29,
+                                        2.2425428284895493e-29,
+                                        6.084349050272822e-30,
+                                        1.0336140634689987e-29,
+                                        1.333582763356748e-29,
+                                        1.3918976322097982e-29,
+                                        2.691152172102855e-29,
+                                        3.362887152674223e-31,
+                                        1.0572706897962463e-29,
+                                        1.0417242409811976e-29,
+                                        7.781095658756792e-30,
+                                        9.834426386182758e-30,
+                                        -1.7326457592702288e-32,
+                                        2.601639869883971e-29,
+                                        2.229261117653648e-29,
+                                        1.186089631537605e-29,
+                                        4.6468054442779387e-29,
+                                        0.0,
+                                        -1.4482936758063174e-32,
+                                        3.0976703339064857e-29,
+                                        1.1635289091896742e-29,
+                                        2.5774921690367238e-30,
+                                        0.0,
+                                        2.0125934957985018e-29,
+                                        1.58976501807891e-29,
+                                        3.0984550376216485e-30,
+                                        0.0,
+                                        2.23664695554687e-29,
+                                        1.0438199287667645e-29,
+                                        6.0690833518265466e-30,
+                                        2.7357749209293633e-33,
+                                        1.2317106237167468e-29,
+                                        8.550901095254364e-30,
+                                        4.940575390997587e-30,
+                                        6.76712499926574e-30,
+                                        1.5057729985728256e-33,
+                                        3.740647332148543e-30,
+                                        1.1727199208436123e-29,
+                                        1.1487512501369841e-29,
+                                        -5.250463067382829e-34,
+                                        -1.3014631701527328e-30,
+                                        4.5966351479017925e-30
+                                    ],
+                                    [
+                                        0.0,
+                                        6.345811272970573e-30,
+                                        -4.163266209821428e-31,
+                                        1.3038583339320813e-34,
+                                        2.3670190591660606e-30,
+                                        7.678968756577125e-30,
+                                        5.03409424208573e-30,
+                                        2.8995659602580704e-30,
+                                        4.134482490909905e-30,
+                                        -1.0771146895341725e-30,
+                                        2.3295175920301954e-31,
+                                        2.9918087887185086e-30,
+                                        -2.2707989220597283e-30,
+                                        1.041301232286088e-30,
+                                        -7.527659970095213e-30,
+                                        -6.902563389497427e-30,
+                                        -1.8509358968527977e-30,
+                                        -1.2271569701906444e-29,
+                                        2.495518083066877e-32,
+                                        -6.313424052616717e-30,
+                                        -4.778075898295847e-30,
+                                        -6.894108293730832e-30,
+                                        -9.56631822405399e-30,
+                                        0.0,
+                                        4.241183617766813e-34,
+                                        -5.314754144813483e-31,
+                                        -7.570600778730751e-30,
+                                        -2.595214627166331e-30,
+                                        0.0,
+                                        -4.407925892758638e-30,
+                                        -6.816376943031295e-30,
+                                        -2.204598042467181e-30,
+                                        0.0,
+                                        -3.796976903890512e-30,
+                                        -7.526759917580676e-30,
+                                        -1.2895972834876793e-30,
+                                        2.866325425045066e-34,
+                                        8.220731345300486e-30,
+                                        3.7550894322328584e-31,
+                                        1.8502450353129324e-30,
+                                        1.6625165186165556e-30,
+                                        -7.085879946756749e-35,
+                                        3.4324836592881036e-30,
+                                        2.5154328381607678e-30,
+                                        3.2088672530413484e-30,
+                                        9.481067235992242e-34,
+                                        5.848242381781631e-31,
+                                        7.54134244222014e-30
+                                    ]
+                                ]
+                            ]
+                        },
+                        "characters refUC is the same": true,
+                        "kp in line": 0.0,
+                        "kpname": null
+                    }
+                ],
+                "indirect gap (eV)": 4.58094833350931,
+                "Minimal direct gap (eV)": 4.58094833350931,
+                "number of inversion-odd states": 4,
+                "symmetry indicators": null
+            }
+        }
+    ],
+    "separated by symmetry": false
+}
