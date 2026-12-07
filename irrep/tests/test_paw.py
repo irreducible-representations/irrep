@@ -1,4 +1,10 @@
 
+import pytest
+
+# Optional dependency: skip this module instead of failing to import it, which would
+# stop pytest collecting every other test file too.
+pytest.importorskip("gpaw")
+
 from .conftest import CALC_TYPE_LIST
 import os
 import pytest

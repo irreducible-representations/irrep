@@ -1,5 +1,10 @@
 
 import pytest
+
+# Optional dependency: skip this module instead of failing to import it, which would
+# stop pytest collecting every other test file too.
+pytest.importorskip("gpaw")
+
 from irrep.tests.conftest import CALC_TYPE_LIST
 from .test_paw import BandstrGpawDiamond, BandstrGpawBismuth  # noqa: F401
 import numpy as np
