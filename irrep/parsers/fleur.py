@@ -68,6 +68,8 @@ class ParserFleur(ParserCommon):
         d = os.path.dirname(os.path.abspath(self.filename))
         self.inp = ET.parse(os.path.join(d, "inp.xml")).getroot()
         self.out = ET.parse(os.path.join(d, "out.xml")).getroot()
+        # parse_header sets this; only a collinear spin-polarised run ever changes it.
+        self.spin_channel = None
         self._read_inp()
         self._read_out()
 
@@ -154,7 +156,7 @@ class ParserFleur(ParserCommon):
         A spinor run reads both records and never comes through here with a channel set,
         so the default of zero is also what every non-polarised run gets.
         """
-        return 1 if getattr(self, "spin_channel", None) == "dw" else 0
+        return 1 if self.spin_channel == "dw" else 0
 
     def parse_lattice(self):
         lattice = self.lattice * BOHR
@@ -238,7 +240,10 @@ class ParserFleur(ParserCommon):
             if not np.array_equal(gv[0, :nG], gv[1, :nG]):
                 raise RuntimeError("the two spinor components list the same number of "
                                    "plane waves in a different order")
-        kg = gv[rec[0] if gv.shape[0] > rec[0] else 0, :nG, :]
+        # A collinear run writes one G list per channel, so the record index picks the
+        # list too; a spinor shares one list between its two components.
+        igv = rec[0] if gv.shape[0] > rec[0] else 0
+        kg = gv[igv, :nG, :]
         return WF, Energy, kg, kpt
 
     def local_orbital_share(self, ik=0):
