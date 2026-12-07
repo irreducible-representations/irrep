@@ -98,7 +98,7 @@
 
 <!--
 Command line when calling inpgen (only for documentation purposes):
-/Users/saez/fleur_versions/fleur-wannierlib-v2/build.ifx26/inpgen -f Si.inp -wann Si:sp -noKsym -kpt wannier#gamma@grid=2,2,2
+inpgen -f Si.inp -wann Si:sp -noKsym -kpt wannier#gamma@grid=2,2,2
 
 Initial (original) inpgen input (only for documentation purposes):
 Si, alpha silicon, bulk, delta project

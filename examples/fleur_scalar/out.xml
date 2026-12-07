@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <fleurOutput fleurOutputVersion="0.38">
    <programVersion version="fleur 42">
-      <compilationInfo date="2026-12-01T16:13:57" user="saez" host="iffcluster1816" flag="I/Users/saez/hdf5-parallel/include -fiopenmp -qmkl  -assume byterecl -no-wrap-margin -fPIC -I/Users/saez/fleur" link="lmkl_scalapack_lp64;-lmkl_blacs_intelmpi_lp64;-L/Users/saez/hdf5-parallel/lib;/usr/lib64/libxml2.so"/>
+      <compilationInfo date="2026-12-01T16:13:57" user="" host="" flag="I/path/to/hdf5-parallel/include -fiopenmp -qmkl  -assume byterecl -no-wrap-margin -fPIC -I/path/to/fleur" link="lmkl_scalapack_lp64;-lmkl_blacs_intelmpi_lp64;-L/path/to/hdf5-parallel/lib;/usr/lib64/libxml2.so"/>
       <gitInfo version="MaX-R8.1-1218-g4b3a4e6da-dirty" branch="wannierlib-v2" lastCommitHash="4b3a4e6dabd2667fa2d64fdcc9f1efc5c038ce59"/>
       <targetComputerArchitectures>GEN</targetComputerArchitectures>
       <precision type="DOUBLE"/>
       <targetStructureClass> </targetStructureClass>
       <additionalCompilerFlags>CPP_MPI             CPP_HDF</additionalCompilerFlags>
-      <programExecution commandLine="/Users/saez/fleur_versions/fleur-wannierlib-v2/build.ifx26/fleur_MPI"/>
+      <programExecution commandLine="/path/to/fleur_versions/fleur-wannierlib-v2/build.ifx26/fleur_MPI"/>
    </programVersion>
    <parallelSetup>
       <openMP ompThreads="1"/>
@@ -1338,7 +1338,7 @@
   </fleurInput>
   <!--
   Command line when calling inpgen (only for documentation purposes):
-  /Users/saez/fleur_versions/fleur-wannierlib-v2/build.ifx26/inpgen -f Si.inp -wann Si:sp -noKsym -kpt wannier#gamma@grid=2,2,2
+  inpgen -f Si.inp -wann Si:sp -noKsym -kpt wannier#gamma@grid=2,2,2
   
   Initial (original) inpgen input (only for documentation purposes):
   Si, alpha silicon, bulk, delta project

@@ -82,7 +82,7 @@
 
 <!--
 Command line when calling inpgen (only for documentation purposes):
-/Users/saez/fleur_versions/fleur-wann_lib/fleur-wannierlib/build.wannlib/inpgen -f /Users/saez/july/fe_bcc.inpgen
+inpgen -f fe_bcc.inpgen
 
 Initial (original) inpgen input (only for documentation purposes):
 Fe bcc AHC benchmark (PBE, spin-polarized; SOC added post-inpgen); RKmax=9.5
