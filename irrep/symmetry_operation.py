@@ -305,6 +305,13 @@ class SymmetryOperation():
             (determinant -1).
         """
         rotxyz = self.rotation_cart
+        # The entries of a cartesian rotation are exact numbers, but the change of
+        # basis leaves residues of order 1e-17 where a zero belongs. For a two-fold
+        # axis that is enough to decide the result: the +1 eigenvector that
+        # np.linalg.eig returns changes sign with those residues, and they differ
+        # from one BLAS build to another, so the spinor rotation and the characters
+        # of that operation are not reproducible. Clear them first.
+        rotxyz = np.where(np.abs(rotxyz) < 1e-10, 0., rotxyz)
 #        print ("rotation in real space:\n",rotxyz)
         E, V = np.linalg.eig(rotxyz)
         if not np.isclose(abs(E), 1).all():
