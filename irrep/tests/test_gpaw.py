@@ -1,3 +1,9 @@
+import pytest
+
+# Optional dependency: skip this module instead of failing to import it, which would
+# stop pytest collecting every other test file too.
+pytest.importorskip("gpaw")
+
 from .conftest import TEST_FILES_PATH
 from pytest import approx
 from irrep.bandstructure import BandStructure
